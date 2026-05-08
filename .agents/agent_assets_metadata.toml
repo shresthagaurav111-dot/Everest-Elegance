@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "bwag3c5C7ty8X8FoTtgwU"
+uri = "file://artifacts/everest-emporium/public/images/bowl.png"
+type = "image"
+title = "Tibetan singing bowl"
+
+[[generated]]
+id = "T65NIe7vB0noJacxcWkkT"
+uri = "file://artifacts/everest-emporium/public/images/scarf.png"
+type = "image"
+title = "Pashmina cashmere scarf"
+
+[[generated]]
+id = "e7zQjqjtkmsBw1FOr78qu"
+uri = "file://artifacts/everest-emporium/public/images/thangka.png"
+type = "image"
+title = "Thangka painting"
