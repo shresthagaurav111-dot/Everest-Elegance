@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -67,100 +67,90 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
-:root, .dark {
-  --button-outline: rgba(255,255,255, .10);
-  --badge-outline: rgba(255,255,255, .05);
+:root {
+  --button-outline: rgba(0, 0, 0, 0.08);
+  --badge-outline: rgba(0, 0, 0, 0.05);
 
-  --opaque-button-border-intensity: 9;
+  --opaque-button-border-intensity: -6;
 
-  --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
+  --elevate-1: rgba(0, 0, 0, 0.03);
+  --elevate-2: rgba(0, 0, 0, 0.06);
 
-  /* Deep Navy Background */
-  --background: 228 67% 7%;
-  /* Ivory Foreground */
-  --foreground: 37 38% 94%;
-  /* Dark Blue Border */
-  --border: 232 50% 15%;
+  /* Soft Ivory Background */
+  --background: 36 40% 97%;
+  /* Soft Charcoal Foreground */
+  --foreground: 25 18% 22%;
+  /* Warm Light Border */
+  --border: 36 20% 87%;
 
-  /* Cards */
-  --card: 232 64% 11%;
-  --card-foreground: 37 38% 94%;
-  --card-border: 232 50% 15%;
+  /* Slightly warm card background */
+  --card: 36 30% 95%;
+  --card-foreground: 25 18% 22%;
+  --card-border: 36 20% 87%;
 
-  --sidebar: 232 64% 11%;
-  --sidebar-foreground: 37 38% 94%;
-  --sidebar-border: 232 50% 15%;
-  --sidebar-primary: 44 55% 54%;
-  --sidebar-primary-foreground: 228 67% 7%;
-  --sidebar-accent: 232 50% 20%;
-  --sidebar-accent-foreground: 37 38% 94%;
-  --sidebar-ring: 44 55% 54%;
+  --sidebar: 36 30% 95%;
+  --sidebar-foreground: 25 18% 22%;
+  --sidebar-border: 36 20% 87%;
+  --sidebar-primary: 30 42% 40%;
+  --sidebar-primary-foreground: 36 40% 97%;
+  --sidebar-accent: 36 25% 91%;
+  --sidebar-accent-foreground: 25 18% 22%;
+  --sidebar-ring: 30 42% 40%;
 
-  --popover: 232 64% 11%;
-  --popover-foreground: 37 38% 94%;
-  --popover-border: 232 50% 15%;
+  --popover: 36 40% 97%;
+  --popover-foreground: 25 18% 22%;
+  --popover-border: 36 20% 87%;
 
-  /* Gold Primary */
-  --primary: 44 55% 54%;
-  --primary-foreground: 228 67% 7%;
+  /* Vicuña Caramel Primary */
+  --primary: 30 42% 40%;
+  --primary-foreground: 36 40% 97%;
 
-  --secondary: 232 50% 20%;
-  --secondary-foreground: 37 38% 94%;
+  /* Pale Oat Secondary */
+  --secondary: 36 25% 91%;
+  --secondary-foreground: 25 18% 22%;
 
-  --muted: 232 50% 15%;
-  --muted-foreground: 37 20% 70%;
+  /* Warm Taupe Muted */
+  --muted: 36 22% 91%;
+  --muted-foreground: 25 12% 50%;
 
-  --accent: 44 55% 54%;
-  --accent-foreground: 228 67% 7%;
+  /* Caramel Accent */
+  --accent: 30 42% 40%;
+  --accent-foreground: 36 40% 97%;
 
-  --destructive: 0 84% 60%;
-  --destructive-foreground: 0 0% 100%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 36 40% 97%;
 
-  --input: 232 50% 20%;
-  --ring: 44 55% 54%;
+  --input: 36 22% 91%;
+  --ring: 30 42% 40%;
 
-  --chart-1: 44 55% 54%;
-  --chart-2: 232 50% 50%;
-  --chart-3: 37 38% 70%;
-  --chart-4: 0 0% 50%;
-  --chart-5: 200 50% 50%;
+  --chart-1: 30 42% 40%;
+  --chart-2: 36 25% 65%;
+  --chart-3: 25 18% 40%;
+  --chart-4: 200 30% 50%;
+  --chart-5: 340 30% 55%;
 
   --app-font-sans: 'Jost', sans-serif;
   --app-font-serif: 'Cormorant Garamond', serif;
   --app-font-mono: Menlo, monospace;
-  --radius: 0rem; /* Luxurious sharp edges */
+  --radius: 0rem;
 
-  --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.5);
-  --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.5);
-  --shadow-sm: 0px 2px 0px 0px hsl(0 0% 0% / 0.5), 0px 1px 2px -1px hsl(0 0% 0% / 0.5);
-  --shadow: 0px 2px 0px 0px hsl(0 0% 0% / 0.5), 0px 1px 2px -1px hsl(0 0% 0% / 0.5);
-  --shadow-md: 0px 2px 0px 0px hsl(0 0% 0% / 0.5), 0px 2px 4px -1px hsl(0 0% 0% / 0.5);
-  --shadow-lg: 0px 2px 0px 0px hsl(0 0% 0% / 0.5), 0px 4px 6px -1px hsl(0 0% 0% / 0.5);
-  --shadow-xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.5), 0px 8px 10px -1px hsl(0 0% 0% / 0.5);
-  --shadow-2xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.5);
+  --shadow-2xs: 0px 1px 3px 0px hsl(25 18% 22% / 0.06);
+  --shadow-xs:  0px 1px 3px 0px hsl(25 18% 22% / 0.08);
+  --shadow-sm:  0px 2px 6px 0px hsl(25 18% 22% / 0.08), 0px 1px 2px -1px hsl(25 18% 22% / 0.05);
+  --shadow:     0px 2px 8px 0px hsl(25 18% 22% / 0.08), 0px 1px 3px -1px hsl(25 18% 22% / 0.05);
+  --shadow-md:  0px 4px 12px 0px hsl(25 18% 22% / 0.09), 0px 2px 4px -1px hsl(25 18% 22% / 0.05);
+  --shadow-lg:  0px 8px 24px 0px hsl(25 18% 22% / 0.10), 0px 4px 6px -1px hsl(25 18% 22% / 0.05);
+  --shadow-xl:  0px 16px 40px 0px hsl(25 18% 22% / 0.12), 0px 8px 10px -1px hsl(25 18% 22% / 0.06);
+  --shadow-2xl: 0px 24px 60px 0px hsl(25 18% 22% / 0.14);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
 
-  --sidebar-primary-border: hsl(var(--sidebar-primary));
   --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  --sidebar-accent-border: hsl(var(--sidebar-accent));
   --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  --primary-border: hsl(var(--primary));
   --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  --secondary-border: hsl(var(--secondary));
   --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  --muted-border: hsl(var(--muted));
   --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  --accent-border: hsl(var(--accent));
   --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
