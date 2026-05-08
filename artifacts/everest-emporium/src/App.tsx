@@ -15,6 +15,7 @@ import About from "@/pages/About";
 import Contact from "@/pages/Contact";
 import ReturnPolicy from "@/pages/ReturnPolicy";
 import Privacy from "@/pages/Privacy";
+import Admin from "@/pages/Admin";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -36,6 +37,7 @@ function AppShell() {
           <Route path="/contact" component={Contact} />
           <Route path="/returns" component={ReturnPolicy} />
           <Route path="/privacy" component={Privacy} />
+          <Route path="/admin" component={Admin} />
           <Route component={NotFound} />
         </Switch>
       </div>
